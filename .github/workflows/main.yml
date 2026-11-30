@@ -16,7 +16,7 @@ jobs:
         python-version: [3.9, "3.10", 3.11, 3.12, 3.13, 3.14]
         runs-on: [ubuntu, windows, macos]
 
-    uses: winstxnhdw/actions/.github/workflows/uv.yml@b1d05bbe75975b88a9515ff925939987a1f24db8 # main
+    uses: winstxnhdw/actions/.github/workflows/uv.yml@aacb7e4e7654eca19f5fa7ea84db83c82e59dcb2 # main
     with:
       runs-on: ${{ matrix.runs-on }}-latest
       recursive-clone: true
